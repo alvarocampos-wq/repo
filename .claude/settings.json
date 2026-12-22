@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "deny": [
+      "mcp__Gmail__send_message",
+      "mcp__Gmail__reply",
+      "mcp__Gmail__forward",
+      "mcp__Gmail_4b362a28__send_message",
+      "mcp__Gmail_4b362a28__reply",
+      "mcp__Gmail_4b362a28__forward",
+      "mcp__Gmail_8e1a1e11__send_message",
+      "mcp__Gmail_8e1a1e11__reply",
+      "mcp__Gmail_8e1a1e11__forward",
+      "mcp__Microsoft_365__outlook_send_mail",
+      "mcp__Microsoft_365__outlook_send_draft",
+      "mcp__Microsoft_365__outlook_forward_mail"
+    ]
+  }
+}

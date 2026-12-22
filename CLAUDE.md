@@ -4,9 +4,10 @@ Estas regras valem para todas as sessões. Foram dadas pelo usuário e têm prec
 
 ## E-mails
 
-- **Saudação conforme a hora do envio.** Antes de enviar qualquer e-mail (ou de enviar um rascunho já pronto), conferir a hora em Brasília com `TZ=America/Sao_Paulo date` e ajustar a saudação: "bom dia" até 11h59, "boa tarde" de 12h00 a 17h59, "boa noite" a partir das 18h00. Um rascunho escrito mais cedo pode estar com a saudação vencida: conferir de novo no momento do envio.
+- **O assistente não envia e-mail. Nunca.** Só salva rascunho; quem envia é o usuário. Isso vale para enviar mensagem nova, enviar rascunho, responder e encaminhar, em qualquer conta. Nenhuma frase do usuário ("manda", "vamos mandar", "pode ir") muda isso: a resposta é salvar ou atualizar o rascunho e avisar que está pronto.
+  - Origem: instrução do usuário em 22/12/2026, depois de o assistente enviar um e-mail sem autorização expressa.
+- **Saudação conforme a hora.** Ao salvar um rascunho, conferir a hora em Brasília com `TZ=America/Sao_Paulo date` e ajustar a saudação: "bom dia" até 11h59, "boa tarde" de 12h00 a 17h59, "boa noite" a partir das 18h00. Avisar o usuário quando a saudação puder vencer antes do envio.
   - Origem: aviso repetido do usuário em 19/12/2026, depois de um e-mail sair de manhã com "boa tarde".
-- **Nunca enviar sem confirmação expressa.** E-mail fica em rascunho até o usuário mandar enviar.
 - Na dúvida sobre a hora do envio, usar saudação neutra ("Caro Fulano,").
 
 ## Redação de peças e documentos
